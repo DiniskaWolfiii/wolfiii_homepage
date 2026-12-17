@@ -40,22 +40,42 @@ export const artSections: ArtworkSection[] = [
 			{
 				filename: 'burgeramt.png',
 				title: 'Pfotenclub Burgeramt',
-				credits: [{ name: '@SillyWiwi', url: 'https://sillywiwibae.carrd.co/'}]
+				credits: [{ name: '@SillyWiwi', url: 'https://sillywiwibae.carrd.co/' }]
 			},
 			{
 				filename: 'badge_notext.png',
 				title: 'Badge',
-				credits: [{ name: '@SillyWiwi', url: 'https://sillywiwibae.carrd.co/'}]
+				credits: [{ name: '@SillyWiwi', url: 'https://sillywiwibae.carrd.co/' }]
 			},
 			{
 				filename: 'wolfiii-kuro.jpg',
 				title: 'Cuddle session',
-				credits: [{ name: '@SillyWiwi', url: 'https://sillywiwibae.carrd.co/'}]
+				credits: [{ name: '@SillyWiwi', url: 'https://sillywiwibae.carrd.co/' }]
 			},
 			{
 				filename: 'nfcroom2026.png',
 				title: 'NFC2026 Roomsign with TheNicked',
-				credits: [{ name: '@Kodalexis', url: 'https://linktr.ee/kodalexis'}]
+				credits: [{ name: '@Kodalexis', url: 'https://linktr.ee/kodalexis' }]
+			},
+			{
+				filename: 'wolfiii_bar.png',
+				title: 'Wolfiii behind a bar',
+				credits: [{ name: '@Fuwahichi', url: 'https://fuwahichi.carrd.co' }]
+			},
+			{
+				filename: 'wolfiii_nicked_ych_meltdown.png',
+				title: 'Wolfiii & TheNicked - YCH Meltdown',
+				credits: [{ name: '@Saizkola', url: 'https://www.rednote.com/user/profile/604c8242000000000100bddd' }]
+			},
+			{
+				filename: 'wolfiii_nicked_ych_snowball.png',
+				title: 'Wolfiii & TheNicked - YCH Snowball Fight',
+				credits: [{ name: '@Rychanism', url: 'https://www.instagram.com/rychanism/' }]
+			},
+			{
+				filename: 'wolfiii_SM.png',
+				title: 'Wolfiii Roaming through night',
+				credits: [{ name: '@40_Shprot', url: 'https://x.com/11shprot?s=21&t=9abydD7SkLjPv4RvjhGfCw' }]
 			}
 		],
 	},
@@ -66,7 +86,7 @@ export const artSections: ArtworkSection[] = [
 				filename: 'rollercoaster.png',
 				title: 'Rollercoaster',
 				credits: [
-					{ 
+					{
 						name: '@myrisdrawwws',
 						url: 'https://discord.com/users/1268028902220103772'
 					},
