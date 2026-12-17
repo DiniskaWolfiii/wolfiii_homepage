@@ -27,7 +27,7 @@ spec:
         runAsGroup: 101
       containers:
         - name: web
-          image: ghcr.io/diniskawolfiii/wolfiii_homepage:7efeeb4
+          image: ghcr.io/diniskawolfiii/wolfiii_homepage:97afab2
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
